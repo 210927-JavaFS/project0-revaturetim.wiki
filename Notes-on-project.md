@@ -1,1 +1,1 @@
-This Friday I am learning how to use the github kanban board to manage the task on my project.
+This Friday I am learning how to use the github kanban board to manage the task on my project.  At this moment, I am just trying to figure out in my own mind what is the most general way I can accomplish this.   
