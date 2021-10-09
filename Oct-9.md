@@ -1,0 +1,1 @@
+I wrote most of my code but I have to figure out how to get it to connect into the database so I can test it and I also have to properly create the tables.
